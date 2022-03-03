@@ -8,8 +8,8 @@ Welcome to the Parcial1_EverAvila_200419533 wiki!
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Alexander Avila</title>
     <style>
-        @import "css/index.css";
-        @import "css/menu.css";
+        @import "index.css";
+        @import "menu.css";
     </style>
 </head>
 
